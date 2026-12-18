@@ -86,6 +86,7 @@ Tracks labeled as `Intro` or `Interlude` often do not have a unique "song title"
 
 ## References
 
+- For rules on defining these **Versions**, see [07-versions.md](./07-versiones.md).
 - For rules on how to reflect these versions in the **Filename**, see [01-filename.md](./01-filename.md).
 - For rules on defining the **Artist** (and separating remixers), see [03-artist.md](./03-artist.md).
 
